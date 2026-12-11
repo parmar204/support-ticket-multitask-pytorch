@@ -1,0 +1,145 @@
+{
+  "test_samples": 4239,
+  "evaluated_on_device": "cuda",
+  "summary_metrics": {
+    "department_accuracy": 0.4055,
+    "department_macro_f1": 0.4315,
+    "department_weighted_f1": 0.3983,
+    "urgency_accuracy": 0.5251,
+    "urgency_macro_f1": 0.5184,
+    "urgency_weighted_f1": 0.5244,
+    "joint_macro_f1": 0.4749
+  },
+  "department_classification_report": {
+    "Billing and Payments": {
+      "precision": 0.728051391862955,
+      "recall": 0.783410138248848,
+      "f1-score": 0.7547169811320755,
+      "support": 434.0
+    },
+    "Customer Service": {
+      "precision": 0.34065934065934067,
+      "recall": 0.24256651017214398,
+      "f1-score": 0.283363802559415,
+      "support": 639.0
+    },
+    "General Inquiry": {
+      "precision": 0.2631578947368421,
+      "recall": 0.5737704918032787,
+      "f1-score": 0.36082474226804123,
+      "support": 61.0
+    },
+    "Human Resources": {
+      "precision": 0.48672566371681414,
+      "recall": 0.6547619047619048,
+      "f1-score": 0.5583756345177665,
+      "support": 84.0
+    },
+    "IT Support": {
+      "precision": 0.2704194260485651,
+      "recall": 0.49,
+      "f1-score": 0.3485064011379801,
+      "support": 500.0
+    },
+    "Product Support": {
+      "precision": 0.3983739837398374,
+      "recall": 0.24623115577889448,
+      "f1-score": 0.30434782608695654,
+      "support": 796.0
+    },
+    "Returns and Exchanges": {
+      "precision": 0.2826747720364742,
+      "recall": 0.44075829383886256,
+      "f1-score": 0.34444444444444444,
+      "support": 211.0
+    },
+    "Sales and Pre-Sales": {
+      "precision": 0.2948207171314741,
+      "recall": 0.5873015873015873,
+      "f1-score": 0.3925729442970822,
+      "support": 126.0
+    },
+    "Service Outages and Maintenance": {
+      "precision": 0.4564459930313589,
+      "recall": 0.7891566265060241,
+      "f1-score": 0.5783664459161147,
+      "support": 166.0
+    },
+    "Technical Support": {
+      "precision": 0.49007444168734493,
+      "recall": 0.323240589198036,
+      "f1-score": 0.3895463510848126,
+      "support": 1222.0
+    },
+    "accuracy": 0.40552016985138006,
+    "macro avg": {
+      "precision": 0.4011403624651007,
+      "recall": 0.513119729760958,
+      "f1-score": 0.43150655734446886,
+      "support": 4239.0
+    },
+    "weighted avg": {
+      "precision": 0.42801165463684754,
+      "recall": 0.40552016985138006,
+      "f1-score": 0.39825926212921997,
+      "support": 4239.0
+    }
+  },
+  "urgency_classification_report": {
+    "low": {
+      "precision": 0.42290748898678415,
+      "recall": 0.5536332179930796,
+      "f1-score": 0.47952047952047955,
+      "support": 867.0
+    },
+    "medium": {
+      "precision": 0.5226796929518492,
+      "recall": 0.4314516129032258,
+      "f1-score": 0.472704323130325,
+      "support": 1736.0
+    },
+    "high": {
+      "precision": 0.5966487133453022,
+      "recall": 0.6094132029339854,
+      "f1-score": 0.6029634109464772,
+      "support": 1636.0
+    },
+    "accuracy": 0.5251238499646143,
+    "macro avg": {
+      "precision": 0.5140786317613119,
+      "recall": 0.531499344610097,
+      "f1-score": 0.5183960711990939,
+      "support": 4239.0
+    },
+    "weighted avg": {
+      "precision": 0.5308209565814735,
+      "recall": 0.5251238499646143,
+      "f1-score": 0.5243706301030754,
+      "support": 4239.0
+    }
+  },
+  "urgency_confusion_matrix": {
+    "labels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "matrix": [
+      [
+        480,
+        248,
+        139
+      ],
+      [
+        452,
+        749,
+        535
+      ],
+      [
+        203,
+        436,
+        997
+      ]
+    ]
+  }
+}
