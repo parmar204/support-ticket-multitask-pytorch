@@ -1,0 +1,38 @@
+{
+  "dept_to_id": {
+    "Billing and Payments": 0,
+    "Customer Service": 1,
+    "General Inquiry": 2,
+    "Human Resources": 3,
+    "IT Support": 4,
+    "Product Support": 5,
+    "Returns and Exchanges": 6,
+    "Sales and Pre-Sales": 7,
+    "Service Outages and Maintenance": 8,
+    "Technical Support": 9
+  },
+  "id_to_dept": {
+    "0": "Billing and Payments",
+    "1": "Customer Service",
+    "2": "General Inquiry",
+    "3": "Human Resources",
+    "4": "IT Support",
+    "5": "Product Support",
+    "6": "Returns and Exchanges",
+    "7": "Sales and Pre-Sales",
+    "8": "Service Outages and Maintenance",
+    "9": "Technical Support"
+  },
+  "urgency_to_id": {
+    "low": 0,
+    "medium": 1,
+    "high": 2
+  },
+  "id_to_urgency": {
+    "0": "low",
+    "1": "medium",
+    "2": "high"
+  },
+  "num_departments": 10,
+  "num_urgencies": 3
+}
