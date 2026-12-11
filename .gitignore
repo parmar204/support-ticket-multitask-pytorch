@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & large model weights (keep .gitkeep)
+data/raw/*.csv
+data/processed/*.csv
+models/*.pt
+models/*.bin
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
